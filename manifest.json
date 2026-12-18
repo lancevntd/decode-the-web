@@ -1,0 +1,7 @@
+{
+  "manifest_version": 3,
+  "name": "decode-the-web — Network Logger",
+  "version": "0.1.0",
+  "description": "Learning example: adds a DevTools panel listing the JSON API calls made by the current page.",
+  "devtools_page": "devtools.html"
+}
